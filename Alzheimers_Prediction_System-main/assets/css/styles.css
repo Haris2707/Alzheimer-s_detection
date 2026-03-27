@@ -1,0 +1,994 @@
+h3 {
+    color: #fff;
+    font-size:1.393rem;
+}
+
+p { 
+    color: #ffffff99;
+    text-shadow: 0px 0px #ffffff99;
+}
+
+a:link {
+    text-decoration: none;
+}
+a:visited {
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: none;
+}
+a:active {
+    text-decoration: none;
+}
+
+footer {
+    visibility: hidden;
+}
+
+body {
+    background-color: #f8f8f8;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#MainMenu {
+    visibility: hidden;
+}
+
+.team-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 30px auto;
+}
+
+.team-member {
+    background-color: #ffffff35;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    width: 200px;
+    height: 130px;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #00000050;
+}
+
+/* button[kind="primary"] {
+    margin-top: 5%;
+    padding: 0 38% 0 39%;
+} */
+
+/* Enhanced Navigation Styles */
+.breadcrumb-container {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #ffffff;
+    backdrop-filter: blur(5px);
+}
+
+.breadcrumb-item, .breadcrumb-link {
+    color: #ffffff99;
+    transition: color 0.3s ease;
+}
+
+.breadcrumb-link:hover {
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.breadcrumb-current {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.breadcrumb-separator {
+    color: #ffffff66;
+    margin: 0 8px;
+}
+
+.nav-button-container {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.method-switch-container {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px 0;
+    backdrop-filter: blur(5px);
+}
+
+.results-navigation {
+    background-color: rgba(255, 255, 255, 0.08);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+    text-align: center;
+    backdrop-filter: blur(5px);
+}
+
+.page-header {
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+.navigation-button {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    margin: 5px;
+}
+
+.navigation-button:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+}
+
+.method-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+    border-radius: 15px;
+    padding: 25px;
+    margin: 15px 0;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.method-card:hover {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.08));
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Method Selection Enhancements */
+.method-icon {
+    font-size: 4em;
+    margin-bottom: 15px;
+    display: block;
+    text-align: center;
+}
+
+.method-title {
+    color: #ffffff;
+    font-size: 1.5em;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.method-description {
+    color: #ffffff99;
+    text-align: center;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.method-requirements {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.guidance-section {
+    background-color: rgba(255, 255, 255, 0.03);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+    border-left: 4px solid rgba(255, 255, 255, 0.3);
+}
+
+.comparison-table {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+/* Enhanced Button Styling for Method Selection */
+.stButton > button {
+    background: linear-gradient(135deg, #4CAF50, #45a049) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 12px 24px !important;
+    font-weight: bold !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3) !important;
+    width: 100% !important;
+    text-transform: none !important;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(135deg, #45a049, #4CAF50) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4) !important;
+}
+
+.stButton > button:active {
+    transform: translateY(0) !important;
+    box-shadow: 0 2px 10px rgba(76, 175, 80, 0.3) !important;
+}
+
+/* Expandable section styling */
+.streamlit-expanderHeader {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border-radius: 5px;
+}
+
+.streamlit-expanderContent {
+    background-color: rgba(255, 255, 255, 0.02) !important;
+    border-radius: 0 0 5px 5px;
+}
+
+/* ===== RESPONSIVE DESIGN ENHANCEMENTS ===== */
+
+/* Mobile-first responsive breakpoints */
+@media (max-width: 768px) {
+    .method-card {
+        margin: 10px 0;
+        padding: 20px;
+    }
+    
+    .method-icon {
+        font-size: 2.5em;
+    }
+    
+    .method-title {
+        font-size: 1.3em;
+    }
+    
+    .team-member {
+        width: 100%;
+        margin: 10px 0;
+    }
+    
+    .nav-button-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .navigation-button {
+        margin: 5px 0;
+        text-align: center;
+    }
+    
+    .breadcrumb-container {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .method-card {
+        padding: 15px;
+        margin: 8px 0;
+    }
+    
+    .method-icon {
+        font-size: 2em;
+    }
+    
+    .method-title {
+        font-size: 1.2em;
+    }
+    
+    .method-description {
+        font-size: 0.9em;
+    }
+    
+    .stButton > button {
+        padding: 10px 16px;
+        font-size: 0.9em;
+    }
+}
+
+/* Tablet and larger screens */
+@media (min-width: 769px) {
+    .method-card {
+        min-height: 400px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    
+    .team-container {
+        max-width: 1200px;
+    }
+}
+
+/* ===== ENHANCED INTERACTIVE ELEMENTS ===== */
+
+/* Loading states and animations */
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.7; }
+    100% { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.method-card {
+    animation: slideIn 0.5s ease-out;
+}
+
+.loading-state {
+    animation: pulse 1.5s infinite;
+}
+
+/* Enhanced hover effects for interactive elements */
+.method-card:hover .method-icon {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+
+.method-card:hover .method-title {
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+/* Focus states for accessibility */
+.stButton > button:focus {
+    outline: 2px solid rgba(255, 255, 255, 0.5);
+    outline-offset: 2px;
+}
+
+.navigation-button:focus {
+    outline: 2px solid rgba(255, 255, 255, 0.5);
+    outline-offset: 2px;
+}
+
+/* ===== DISABLED STATE STYLING ===== */
+
+.method-card-disabled {
+    opacity: 0.6;
+    background: linear-gradient(135deg, rgba(128, 128, 128, 0.1), rgba(128, 128, 128, 0.05)) !important;
+    border-color: rgba(128, 128, 128, 0.2) !important;
+    cursor: not-allowed;
+    position: relative;
+}
+
+.method-card-disabled::before {
+    content: "⚠️ UNAVAILABLE";
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: rgba(244, 67, 54, 0.8);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.7em;
+    font-weight: bold;
+    z-index: 10;
+}
+
+.method-card-disabled:hover {
+    transform: none !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1) !important;
+    background: linear-gradient(135deg, rgba(128, 128, 128, 0.1), rgba(128, 128, 128, 0.05)) !important;
+}
+
+.method-card-disabled .method-icon {
+    opacity: 0.5;
+    filter: grayscale(100%);
+}
+
+.method-card-disabled .method-title {
+    color: #999999 !important;
+    text-decoration: line-through;
+}
+
+.method-card-disabled .method-description {
+    color: #666666 !important;
+}
+
+/* Enhanced available state styling */
+.method-card:not(.method-card-disabled) {
+    position: relative;
+}
+
+.method-card:not(.method-card-disabled)::before {
+    content: "✅ READY";
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: rgba(76, 175, 80, 0.8);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.7em;
+    font-weight: bold;
+    z-index: 10;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.method-card:not(.method-card-disabled):hover::before {
+    opacity: 1;
+}
+
+/* ===== ENHANCED FORM STYLING ===== */
+
+/* Input field enhancements */
+.stSelectbox > div > div {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 5px !important;
+}
+
+.stNumberInput > div > div > input {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 5px !important;
+    color: #ffffff !important;
+}
+
+.stFileUploader > div {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border: 2px dashed rgba(255, 255, 255, 0.3) !important;
+    border-radius: 10px !important;
+    padding: 20px !important;
+    transition: all 0.3s ease !important;
+}
+
+.stFileUploader > div:hover {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+/* ===== STATUS AND FEEDBACK STYLING ===== */
+
+/* System status indicators */
+.status-available {
+    color: #4CAF50;
+    background-color: rgba(76, 175, 80, 0.1);
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.status-unavailable {
+    color: #f44336;
+    background-color: rgba(244, 67, 54, 0.1);
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.status-loading {
+    color: #ff9800;
+    background-color: rgba(255, 152, 0, 0.1);
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+/* ===== RESULTS DISPLAY ENHANCEMENTS ===== */
+
+.prediction-result {
+    background: linear-gradient(135deg, rgba(76, 175, 80, 0.1), rgba(76, 175, 80, 0.05));
+    border: 1px solid rgba(76, 175, 80, 0.3);
+    border-radius: 15px;
+    padding: 25px;
+    margin: 20px 0;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+.prediction-result.high-risk {
+    background: linear-gradient(135deg, rgba(244, 67, 54, 0.1), rgba(244, 67, 54, 0.05));
+    border-color: rgba(244, 67, 54, 0.3);
+}
+
+.prediction-result.low-risk {
+    background: linear-gradient(135deg, rgba(76, 175, 80, 0.1), rgba(76, 175, 80, 0.05));
+    border-color: rgba(76, 175, 80, 0.3);
+}
+
+.confidence-score {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* ===== NAVIGATION ENHANCEMENTS ===== */
+
+.breadcrumb-container {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.breadcrumb-container:hover {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.08));
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* ===== ACCESSIBILITY IMPROVEMENTS ===== */
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .method-card {
+        border: 2px solid #ffffff;
+        background: rgba(0, 0, 0, 0.8);
+    }
+    
+    .method-title, .method-description {
+        color: #ffffff !important;
+    }
+    
+    .navigation-button {
+        border: 2px solid #ffffff;
+        background-color: rgba(0, 0, 0, 0.8);
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    .method-card {
+        animation: none;
+        transition: none;
+    }
+    
+    .method-card:hover {
+        transform: none;
+    }
+    
+    .navigation-button {
+        transition: none;
+    }
+    
+    .stButton > button {
+        transition: none;
+    }
+}
+
+/* ===== PRINT STYLES ===== */
+
+@media print {
+    .method-card {
+        background: white !important;
+        color: black !important;
+        border: 1px solid black !important;
+        box-shadow: none !important;
+    }
+    
+    .navigation-button, .stButton > button {
+        display: none !important;
+    }
+    
+    .breadcrumb-container {
+        background: white !important;
+        color: black !important;
+        border: 1px solid black !important;
+    }
+}
+/* ===== ENHANCED BUTTON STYLING ===== */
+
+/* Primary action buttons */
+.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #2196F3, #1976D2) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 12px 24px !important;
+    font-weight: bold !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 15px rgba(33, 150, 243, 0.3) !important;
+    text-transform: none !important;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background: linear-gradient(135deg, #1976D2, #1565C0) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(33, 150, 243, 0.4) !important;
+}
+
+/* Secondary action buttons */
+.stButton > button[kind="secondary"] {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05)) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 8px !important;
+    padding: 10px 20px !important;
+    transition: all 0.3s ease !important;
+}
+
+.stButton > button[kind="secondary"]:hover {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1)) !important;
+    border-color: rgba(255, 255, 255, 0.5) !important;
+    transform: translateY(-1px) !important;
+}
+
+/* Disabled button states */
+.stButton > button:disabled {
+    background: rgba(128, 128, 128, 0.3) !important;
+    color: rgba(255, 255, 255, 0.5) !important;
+    border-color: rgba(128, 128, 128, 0.3) !important;
+    cursor: not-allowed !important;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* ===== FORM ELEMENT ENHANCEMENTS ===== */
+
+/* Enhanced selectbox styling */
+.stSelectbox label {
+    color: #ffffff !important;
+    font-weight: 500 !important;
+    margin-bottom: 5px !important;
+}
+
+.stSelectbox > div > div > div {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 5px !important;
+    color: #ffffff !important;
+}
+
+.stSelectbox > div > div > div:hover {
+    border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.stSelectbox > div > div > div:focus-within {
+    border-color: #2196F3 !important;
+    box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.2) !important;
+}
+
+/* Enhanced number input styling */
+.stNumberInput label {
+    color: #ffffff !important;
+    font-weight: 500 !important;
+    margin-bottom: 5px !important;
+}
+
+.stNumberInput > div > div > input {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 5px !important;
+    color: #ffffff !important;
+    padding: 8px 12px !important;
+}
+
+.stNumberInput > div > div > input:hover {
+    border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.stNumberInput > div > div > input:focus {
+    border-color: #2196F3 !important;
+    box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.2) !important;
+    outline: none !important;
+}
+
+/* Enhanced file uploader styling */
+.stFileUploader label {
+    color: #ffffff !important;
+    font-weight: 500 !important;
+    margin-bottom: 10px !important;
+}
+
+.stFileUploader > div > div {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border: 2px dashed rgba(255, 255, 255, 0.3) !important;
+    border-radius: 10px !important;
+    padding: 30px 20px !important;
+    text-align: center !important;
+    transition: all 0.3s ease !important;
+}
+
+.stFileUploader > div > div:hover {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    border-color: rgba(255, 255, 255, 0.5) !important;
+    border-style: solid !important;
+}
+
+.stFileUploader > div > div > div {
+    color: #ffffff99 !important;
+}
+
+/* ===== LOADING AND PROGRESS INDICATORS ===== */
+
+/* Spinner and loading states */
+.stSpinner > div {
+    border-color: rgba(255, 255, 255, 0.3) !important;
+    border-top-color: #2196F3 !important;
+}
+
+/* Progress bar styling */
+.stProgress > div > div {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    border-radius: 10px !important;
+}
+
+.stProgress > div > div > div {
+    background: linear-gradient(90deg, #4CAF50, #45a049) !important;
+    border-radius: 10px !important;
+}
+
+/* ===== ALERT AND MESSAGE STYLING ===== */
+
+/* Success messages */
+.stSuccess {
+    background: linear-gradient(135deg, rgba(76, 175, 80, 0.1), rgba(76, 175, 80, 0.05)) !important;
+    border: 1px solid rgba(76, 175, 80, 0.3) !important;
+    border-radius: 10px !important;
+    backdrop-filter: blur(5px) !important;
+}
+
+/* Warning messages */
+.stWarning {
+    background: linear-gradient(135deg, rgba(255, 152, 0, 0.1), rgba(255, 152, 0, 0.05)) !important;
+    border: 1px solid rgba(255, 152, 0, 0.3) !important;
+    border-radius: 10px !important;
+    backdrop-filter: blur(5px) !important;
+}
+
+/* Error messages */
+.stError {
+    background: linear-gradient(135deg, rgba(244, 67, 54, 0.1), rgba(244, 67, 54, 0.05)) !important;
+    border: 1px solid rgba(244, 67, 54, 0.3) !important;
+    border-radius: 10px !important;
+    backdrop-filter: blur(5px) !important;
+}
+
+/* Info messages */
+.stInfo {
+    background: linear-gradient(135deg, rgba(33, 150, 243, 0.1), rgba(33, 150, 243, 0.05)) !important;
+    border: 1px solid rgba(33, 150, 243, 0.3) !important;
+    border-radius: 10px !important;
+    backdrop-filter: blur(5px) !important;
+}
+
+/* ===== TABLE AND DATA DISPLAY ===== */
+
+/* Enhanced table styling */
+.stDataFrame {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+}
+
+.stDataFrame table {
+    background-color: transparent !important;
+}
+
+.stDataFrame th {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: #ffffff !important;
+    font-weight: bold !important;
+    padding: 12px !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+.stDataFrame td {
+    color: #ffffff99 !important;
+    padding: 10px 12px !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.stDataFrame tr:hover {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+/* ===== METRIC AND KPI STYLING ===== */
+
+/* Enhanced metrics display */
+.stMetric {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05)) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    border-radius: 10px !important;
+    padding: 15px !important;
+    backdrop-filter: blur(5px) !important;
+}
+
+.stMetric label {
+    color: #ffffff99 !important;
+    font-size: 0.9em !important;
+}
+
+.stMetric > div {
+    color: #ffffff !important;
+    font-weight: bold !important;
+}
+
+/* ===== CUSTOM UTILITY CLASSES ===== */
+
+/* Glassmorphism effect */
+.glass-effect {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+}
+
+/* Hover glow effect */
+.glow-on-hover:hover {
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+    transition: box-shadow 0.3s ease;
+}
+
+/* Fade in animation */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Slide up animation */
+.slide-up {
+    animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== DARK MODE ENHANCEMENTS ===== */
+
+/* Ensure consistent dark theme */
+[data-theme="dark"] {
+    --background-color: #0e1117;
+    --secondary-background-color: #262730;
+    --text-color: #fafafa;
+    --primary-color: #ff6b6b;
+}
+
+/* Override any light theme elements */
+.stApp {
+    background-color: var(--background-color, #0e1117) !important;
+}
+
+/* ===== FINAL RESPONSIVE ADJUSTMENTS ===== */
+
+/* Extra small devices */
+@media (max-width: 320px) {
+    .method-card {
+        padding: 12px;
+        margin: 5px 0;
+    }
+    
+    .method-icon {
+        font-size: 1.8em;
+    }
+    
+    .method-title {
+        font-size: 1.1em;
+    }
+    
+    .stButton > button {
+        padding: 8px 12px;
+        font-size: 0.8em;
+    }
+    
+    .breadcrumb-container {
+        padding: 6px 10px;
+        font-size: 11px;
+    }
+}
+
+/* Large screens optimization */
+@media (min-width: 1200px) {
+    .method-card {
+        max-width: 500px;
+        margin: 20px auto;
+    }
+    
+    .team-container {
+        max-width: 1400px;
+    }
+    
+    .nav-button-container {
+        max-width: 800px;
+        margin: 20px auto;
+    }
+}
+
+/* === TEAM MEMBER FIXES === */
+
+.team-member {
+    background-color: #ffffff35;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    width: 200px;
+    min-height: 130px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+}
+
+.team-member:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.7);
+    background-color: #ffffff45;
+}
+
+.team-member h3 {
+    color: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 1.3rem !important;
+    font-weight: bold !important;
+    text-align: center !important;
+}
+
+.team-member p {
+    color: #ffffff !important;
+    margin: 8px 0 0 0 !important;
+    padding: 0 !important;
+    font-size: 1rem !important;
+    text-align: center !important;
+    font-weight: normal !important;
+}
+
+/* Override any anchor tag styling within team members */
+a .team-member h3 {
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+a .team-member p {
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+a:hover .team-member h3 {
+    color: #ffffff !important;
+}
+
+a:hover .team-member p {
+    color: #ffffff !important;
+}
+
+a:visited .team-member h3 {
+    color: #ffffff !important;
+}
+
+a:visited .team-member p {
+    color: #ffffff !important;
+}
